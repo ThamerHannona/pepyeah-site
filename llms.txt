@@ -1,0 +1,19 @@
+# PEP YEAH
+
+> PEP YEAH is an iPhone app for tracking peptides, GLP-1s, TRT and nutrition together: doses (injectable + oral), meals with photos + macros, progress signals (weight, sleep, hydration, side effects), vial inventory, and a dose / reconstitution calculator. It is a tracking companion, not medical advice and not a medical device.
+
+## Pricing
+- Free: free to download and track up to 2 active compounds.
+- Pro: $8.99/month or $49.99/year, with a 3-day free trial, purchased in the App Store. Cancel anytime in Apple ID subscription settings.
+
+## Guardrails
+- No prescribing. No sourcing. No dose-change recommendations.
+- Your records are exportable (CSV/PDF). Delete your data any time.
+
+## Pages
+- [Home](https://pepyeah.com/)
+- [FAQ](https://pepyeah.com/#faq)
+- [Support](https://pepyeah.com/support/)
+- [Privacy Policy](https://pepyeah.com/privacy/)
+- [Terms of Service](https://pepyeah.com/terms/)
+- [App Store](https://apps.apple.com/app/pep-yeah/id6771521607)
