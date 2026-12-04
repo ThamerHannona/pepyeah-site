@@ -39,6 +39,18 @@
     .cta:hover{text-decoration:none}
     .src{font-size:.85rem;color:var(--muted)}
   </style>
+<script type="module">
+  import { analytics } from 'https://esm.sh/@heycatch/sdk@0.8.5';
+  analytics.init({
+    projectKey: 'hck_pk_00rNCeTCsYF9W2MOCPBwBymcwZ0x3Hpk',
+    site: 'landing',
+    requestBatching: false,
+    install: {
+      framework: 'web',
+      agent: 'other',
+    },
+  });
+</script>
 </head>
 <body>
   <div class="wrap">
