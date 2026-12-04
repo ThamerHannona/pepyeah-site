@@ -36,6 +36,18 @@ footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--border);color
 footer a{color:var(--muted)}
 footer a:hover{color:#fff}
 </style>
+<script type="module">
+  import { analytics } from 'https://esm.sh/@heycatch/sdk@0.8.5';
+  analytics.init({
+    projectKey: 'hck_pk_00rNCeTCsYF9W2MOCPBwBymcwZ0x3Hpk',
+    site: 'landing',
+    requestBatching: false,
+    install: {
+      framework: 'web',
+      agent: 'other',
+    },
+  });
+</script>
 </head>
 <body>
   <div class="wrap">
