@@ -3,8 +3,85 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Support — PEP YEAH</title>
-  <meta name="description" content="Support page for PEP YEAH." />
+  <title>PEP YEAH Support: Help with Sign-in, Subscriptions and Data</title>
+  <meta name="description" content="Get help with the PEP YEAH app: sign-in problems, managing or cancelling your Pro subscription, and exporting or deleting your data." />
+  <link rel="canonical" href="https://pepyeah.com/support/" />
+
+  <meta property="og:title" content="PEP YEAH Support: Help with Sign-in, Subscriptions and Data" />
+  <meta property="og:description" content="Get help with the PEP YEAH app: sign-in problems, managing or cancelling your Pro subscription, and exporting or deleting your data." />
+  <meta property="og:url" content="https://pepyeah.com/support/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://pepyeah.com/assets/og-card-1200x630.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="PEP YEAH — Peptide, GLP-1 &amp; TRT Tracker for iPhone" />
+
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="PEP YEAH Support: Help with Sign-in, Subscriptions and Data" />
+  <meta name="twitter:description" content="Get help with the PEP YEAH app: sign-in problems, managing or cancelling your Pro subscription, and exporting or deleting your data." />
+  <meta name="twitter:image" content="https://pepyeah.com/assets/og-card-1200x630.png" />
+  <meta name="twitter:image:alt" content="PEP YEAH — Peptide, GLP-1 &amp; TRT Tracker for iPhone" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://pepyeah.com/#organization",
+        "name": "PEP YEAH",
+        "url": "https://pepyeah.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://pepyeah.com/pep-yeah-icon.png",
+          "width": 313,
+          "height": 319
+        },
+        "sameAs": [
+          "https://www.instagram.com/pepyeah/",
+          "https://apps.apple.com/us/app/id6771521607"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://pepyeah.com/support/#webpage",
+        "url": "https://pepyeah.com/support/",
+        "name": "PEP YEAH Support: Help with Sign-in, Subscriptions and Data",
+        "description": "Get help with the PEP YEAH app: sign-in problems, managing or cancelling your Pro subscription, and exporting or deleting your data.",
+        "inLanguage": "en",
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": "PEP YEAH",
+          "url": "https://pepyeah.com/"
+        },
+        "about": {
+          "@id": "https://pepyeah.com/#organization"
+        },
+        "breadcrumb": {
+          "@id": "https://pepyeah.com/support/#breadcrumb"
+        }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "@id": "https://pepyeah.com/support/#breadcrumb",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "PEP YEAH",
+            "item": "https://pepyeah.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Support",
+            "item": "https://pepyeah.com/support/"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
   <link rel="icon" type="image/png" href="/pep-yeah-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -32,6 +109,13 @@
     footer{margin-top:28px;padding-top:18px;border-top:1px solid var(--border);color:var(--muted);font-size:.9rem;display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
     footer a{color:var(--muted)}
     footer a:hover{color:#fff}
+    .related{margin-top:28px;padding-top:18px;border-top:1px solid var(--border)}
+    .related h2{font-size:1rem;margin:0 0 .5rem;color:#fff}
+    .related ul{margin:0;padding-left:1.2rem}
+    .related li{margin:.25rem 0}
+    .breadcrumb{font-size:.85rem;color:var(--muted);margin:0 0 14px}
+    .breadcrumb a{color:var(--muted)}
+    .breadcrumb a:hover{color:#fff}
   </style>
 </head>
 <body>
@@ -44,19 +128,20 @@
         <a href="/privacy/">Privacy</a>
       </div>
     </div>
+    <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">PEP YEAH</a> › <span aria-current="page">Support</span></nav>
     <div class="card">
       <h1>Support — PEP YEAH</h1>
       <p>Need help? Email <a href="mailto:support@pepyeah.com">support@pepyeah.com</a>.</p>
       <p class="note">For faster support, include your device (iPhone model), iOS version, and what you were doing when the issue happened.</p>
       <hr/>
 
-      <h2>Account and sign-in</h2>
+      <h2 id="account">Account and sign-in</h2>
       <ul>
         <li><strong>Sign in options:</strong> Apple, Google, or email (depending on your app build).</li>
         <li><strong>Trouble signing in:</strong> confirm you’re using the same method you originally used.</li>
       </ul>
 
-      <h2>Subscriptions (iOS)</h2>
+      <h2 id="subscriptions">Subscriptions (iOS)</h2>
       <p>PEP YEAH Pro subscriptions on iOS are purchased through <strong>Apple In‑App Purchase</strong>.</p>
       <ul>
         <li><strong>Manage/cancel:</strong> open iOS Settings → your name → Subscriptions.</li>
@@ -64,7 +149,7 @@
         <li><strong>Deleting the app:</strong> removing the app does not cancel your Apple subscription.</li>
       </ul>
 
-      <h2>Exporting and deleting data</h2>
+      <h2 id="data">Exporting and deleting data</h2>
       <ul>
         <li><strong>Exports:</strong> the app may offer exports such as PDF reports, depending on feature availability.</li>
         <li><strong>Delete account:</strong> use the in-app delete option (if available) or email <a href="mailto:support@pepyeah.com">support@pepyeah.com</a>.</li>
@@ -74,8 +159,17 @@
       <p>PEP YEAH is a tracking tool. It does not prescribe, source compounds, diagnose conditions, or recommend dose changes. If you have health concerns, consult a qualified clinician.</p>
     </div>
     <p class="note">Questions: <a href="mailto:support@pepyeah.com">support@pepyeah.com</a></p>
+    <aside class="related" aria-label="Related">
+      <h2>Related</h2>
+      <ul>
+        <li><a href="/#faq">PEP YEAH FAQ: what’s free, what Pro costs, and cancelling</a></li>
+        <li><a href="/#pricing">PEP YEAH pricing: free, Pro monthly and Pro yearly</a></li>
+        <li><a href="/privacy/">PEP YEAH Privacy Policy</a></li>
+        <li><a href="/terms/">PEP YEAH Terms of Service</a></li>
+      </ul>
+    </aside>
     <footer>
-      <div>© 2026 Shake and Bake Labs</div>
+      <div>© 2026 PEP YEAH</div>
       <div><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a> · <a href="/support/">Support</a></div>
     </footer>
   </div>
